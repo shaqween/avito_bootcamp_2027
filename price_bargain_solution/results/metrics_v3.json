@@ -1,0 +1,127 @@
+{
+  "validation_train_only": {
+    "macro_f1": 0.8672143396188747,
+    "verticals": {
+      "Goods": {
+        "P": 292,
+        "T": 315,
+        "C": 285,
+        "F1": 0.9390444810543658
+      },
+      "Realty": {
+        "P": 142,
+        "T": 157,
+        "C": 131,
+        "F1": 0.8762541806020067
+      },
+      "Services": {
+        "P": 50,
+        "T": 47,
+        "C": 35,
+        "F1": 0.7216494845360825
+      },
+      "Transport": {
+        "P": 753,
+        "T": 745,
+        "C": 698,
+        "F1": 0.931909212283044
+      }
+    }
+  },
+  "validation_experiments": {
+    "old": 0.855645140372198,
+    "extended_rank_and_dialogue": 0.8652589109212718,
+    "contextual_offer_features": 0.8665982798234815,
+    "specialized_stack": 0.8672143396188747,
+    "hard_boundary_rule_gain": 0.0,
+    "soft_boundary_prior_gain": 0.0,
+    "deterministic_maximum_rule_gain": 0.0
+  },
+  "selected_extended_mixture": {
+    "Realty": "extended_0.4",
+    "Services": "chat_0.8",
+    "Transport": "chat_0.2",
+    "Goods": "extended_1.0"
+  },
+  "final_specialized_weights": {
+    "Goods": 0.6,
+    "Realty": 0.0,
+    "Transport": 0.0,
+    "Services": 0.0
+  },
+  "final_validation_thresholds": {
+    "Realty": 0.55,
+    "Services": -1.575,
+    "Transport": -0.4,
+    "Goods": 0.65
+  },
+  "refit": {
+    "labelled_chats": 23497,
+    "full_fit_time_seconds": 492.6,
+    "added_training_data_fraction": 0.18217951298047896,
+    "excludes_later_specialized_stack": true,
+    "test_f1": null
+  },
+  "llm_review": {
+    "stage_3_changes": 15,
+    "method": "ChatGPT contextual judgement on selected test disagreements, recorded for deterministic replay",
+    "automatic_api_used": false
+  },
+  "rubert": {
+    "trained": false,
+    "reason": "No GPU, PyTorch, Transformers or cached model weights in execution environment; external model downloads unavailable."
+  },
+  "stepik_previous_best": 0.92359,
+  "stepik_v3": {
+    "macro_f1": 0.93181,
+    "Goods": 0.959,
+    "Realty": 0.948,
+    "Services": 0.876,
+    "Transport": 0.944,
+    "source": "Stepik screenshot of third reported submission; per-vertical values rounded",
+    "mode": "reviewed"
+  },
+  "answers": {
+    "auto": {
+      "rows": 3349,
+      "prices": 1188,
+      "sha256": "980666890854bde616f67d6361caf684edc56e9913978ccb3ddee2e3a0749833"
+    },
+    "full": {
+      "rows": 3349,
+      "prices": 1188,
+      "sha256": "7563ea2dcc459887a2f126c3599260e5abd162bf3aac330fdf3b132e2be44007"
+    },
+    "reviewed": {
+      "rows": 3349,
+      "prices": 1231,
+      "sha256": "31561c69402154689a2048a7d698660d9df15a5098a76736dcd9019e326cf15e"
+    }
+  },
+  "verification": {
+    "cached_reproduction": true,
+    "unit_tests_passed": 3,
+    "fresh_training_rerun_after_packaging": false
+  },
+  "validation_error_counts": {
+    "baseline": {
+      "missed_prices": 90,
+      "extra_prices": 51,
+      "nonmatching_prices": 41,
+      "correct_prices": 1133
+    },
+    "v3": {
+      "missed_prices": 73,
+      "extra_prices": 46,
+      "nonmatching_prices": 42,
+      "correct_prices": 1149
+    }
+  },
+  "validation_example": {
+    "vertical": "Services",
+    "anonymized": "Buyer offered a per-slide rate despite a higher seller counteroffer.",
+    "reference": "50р",
+    "old": "NONE",
+    "new": "50р"
+  }
+}

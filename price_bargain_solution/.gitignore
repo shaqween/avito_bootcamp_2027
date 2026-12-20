@@ -10,3 +10,13 @@ results/val_predictions.csv
 results/reproduced_metrics.json
 .DS_Store
 .cache_inputs.json
+run_bert/
+run_tiny/
+*.pt
+*.safetensors
+*.jsonl
+results/val_predictions_v3*.csv
+results/validation_v3_recomputed.json
+.env
+local_llm_decisions.csv
+disagreements.jsonl
