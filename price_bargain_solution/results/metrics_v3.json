@@ -123,5 +123,17 @@
     "reference": "50р",
     "old": "NONE",
     "new": "50р"
+  },
+  "v4_review_experiment": {
+    "stepik_macro_f1": null,
+    "changes": 8,
+    "by_vertical": {
+      "Transport": 7,
+      "Services": 1
+    },
+    "rows": 3349,
+    "prices": 1225,
+    "sha256": "50358149958d9c9a3ff8774b753cff1473152d975d7f5b5158e8a6a1aad373a6",
+    "method": "ChatGPT review of model disagreements and low-margin candidates; not an automatic API call"
   }
 }
