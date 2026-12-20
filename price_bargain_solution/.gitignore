@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.pkl
+*.log
+upload/*.csv
+results/answer*.csv
+results/val_predictions.csv
+results/reproduced_metrics.json
+.DS_Store
+.cache_inputs.json

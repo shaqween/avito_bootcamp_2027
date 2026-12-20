@@ -1,0 +1,93 @@
+{
+  "data": {
+    "train": {
+      "rows": 19876,
+      "sha256": "5a6312e4e1d2df940e194647ea6775b120170caf9e820641b8490e01b34e3d70"
+    },
+    "val": {
+      "rows": 3621,
+      "sha256": "19d424038a373db9539ddcbbd61371c309a034bc66d46dbd2610403ff60823e6"
+    },
+    "test": {
+      "rows": 3349,
+      "sha256": "65e360217585efa520e1ac7959b6d2a3fab107ea40c38950f76c11f5089b3d4c"
+    }
+  },
+  "validation": {
+    "model_only_macro_f1": 0.855645140372198,
+    "per_vertical": {
+      "Goods": 0.920265780730897,
+      "Realty": 0.8716216216216216,
+      "Services": 0.7045454545454546,
+      "Transport": 0.9261477045908184
+    },
+    "counts": {
+      "Goods": {
+        "P": 287,
+        "T": 315,
+        "C": 277,
+        "F1": 0.920265780730897
+      },
+      "Realty": {
+        "P": 139,
+        "T": 157,
+        "C": 129,
+        "F1": 0.8716216216216216
+      },
+      "Services": {
+        "P": 41,
+        "T": 47,
+        "C": 31,
+        "F1": 0.7045454545454546
+      },
+      "Transport": {
+        "P": 758,
+        "T": 745,
+        "C": 696,
+        "F1": 0.9261477045908184
+      }
+    }
+  },
+  "selected_models": {
+    "Realty": "trees",
+    "Services": "mix4",
+    "Transport": "mix1",
+    "Goods": "mix1"
+  },
+  "thresholds": {
+    "Realty": 0.5499999999999838,
+    "Services": -1.0250000000000106,
+    "Transport": -0.7750000000000115,
+    "Goods": 0.799999999999983
+  },
+  "stepik_reported_results": [
+    {
+      "version": 1,
+      "macro_f1": 0.91602,
+      "Goods": 0.945,
+      "Realty": 0.94,
+      "Services": 0.836,
+      "Transport": 0.942
+    },
+    {
+      "version": 2,
+      "macro_f1": 0.92359,
+      "Goods": 0.958,
+      "Realty": 0.948,
+      "Services": 0.844,
+      "Transport": 0.945
+    }
+  ],
+  "reviewed_stage_counts": {
+    "stage_1": 95,
+    "stage_2": 37
+  },
+  "final_answer_sha256": "3b78ed93ccc68252e6435d7c5512b4928a1009ba6e4f0903bf751422707e8fcb",
+  "final_answer_rows": 3349,
+  "final_price_count": 1237,
+  "verification": {
+    "reproduction_from_saved_scores": "byte-for-byte match for both reviewed submissions",
+    "unit_tests_passed": 3,
+    "fresh_training_rerun_after_packaging": false
+  }
+}
